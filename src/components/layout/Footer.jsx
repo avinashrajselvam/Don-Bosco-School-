@@ -24,7 +24,6 @@ const quickLinks = [
   { to: '/about',             label: 'About Us' },
   { to: '/academics',         label: 'Academics' },
   { to: '/admissions',        label: 'Admissions' },
-  { to: '/facilities',        label: 'Facilities' },
   { to: '/gallery',           label: 'Gallery' },
   { to: '/contact',           label: 'Contact Us' },
 ];

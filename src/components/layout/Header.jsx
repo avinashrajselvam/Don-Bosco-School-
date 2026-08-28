@@ -7,7 +7,6 @@ const navLinks = [
   { to: '/about',             label: 'About Us' },
   { to: '/principal-message', label: "Principal's Message" },
   { to: '/academics',         label: 'Academics' },
-  { to: '/facilities',        label: 'Facilities' },
   { to: '/gallery',           label: 'Gallery' },
   { to: '/contact',           label: 'Contact Us' },
 ];
